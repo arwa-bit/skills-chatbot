@@ -1,0 +1,6 @@
+pandas>=2.2
+altair>=5
+streamlit>=1.50
+google-genai>=3,<4
+python-dotenv
+pytest

@@ -1,0 +1,23 @@
+// Export 1: one row per skill. Run in the DAX query view, then click Copy.
+DEFINE
+    MEASURE '_Mesures'[x postings] =
+        CALCULATE ( [Nb offres],
+            CROSSFILTER ( PontOffreCompetence[job_id], FactOffres[job_id], BOTH ) )
+    MEASURE '_Mesures'[x n budgets] =
+        CALCULATE ( COUNT ( FactOffres[budget_valide] ),
+            CROSSFILTER ( PontOffreCompetence[job_id], FactOffres[job_id], BOTH ) )
+    MEASURE '_Mesures'[x median budget] =
+        IF ( [x n budgets] >= 30,
+            CALCULATE ( [Budget médian],
+                CROSSFILTER ( PontOffreCompetence[job_id], FactOffres[job_id], BOTH ) ) )
+EVALUATE
+SUMMARIZECOLUMNS (
+    DimCompetence[competence],
+    "postings", [x postings],
+    "n_rates", [Nb taux compétence],
+    "median_rate", [Taux médian compétence],
+    "n_budgets", [x n budgets],
+    "median_budget", [x median budget],
+    "entry_share", [Part débutant compétence]
+)
+ORDER BY [postings] DESC

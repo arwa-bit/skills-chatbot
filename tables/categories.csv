@@ -1,0 +1,13 @@
+category_group,postings,n_rates,median_rate,n_budgets,median_budget,entry_share
+Design & Creative,5434,1779,28.0,2665,100.0,0.1331
+Sales & Marketing,4530,1996,20.0,1521,175.0,0.077
+"Web, Mobile & Software Dev",3145,1244,30.0,1362,150.0,0.0776
+Admin Support,1654,826,15.0,564,58.0,0.2455
+Accounting & Consulting,1040,545,28.0,288,200.0,0.0596
+Engineering & Architecture,978,367,30.0,411,150.0,0.0521
+Writing,779,250,36.0,386,100.0,0.122
+Data Science & Analytics,478,228,40.0,175,150.0,0.09
+Customer Service,451,264,15.0,103,150.0,0.1774
+Translation,435,170,20.0,209,40.0,0.3425
+Legal,401,168,98.0,136,275.0,0.0424
+IT & Networking,395,183,50.0,135,300.0,0.0203

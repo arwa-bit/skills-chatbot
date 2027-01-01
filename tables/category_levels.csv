@@ -1,0 +1,37 @@
+category_group,experience_level,postings,n_rates,median_rate,n_budgets,median_budget
+Accounting & Consulting,entry,62,31,15.0,21,
+Accounting & Consulting,expert,377,187,48.0,103,500.0
+Accounting & Consulting,intermediate,601,327,25.0,164,150.0
+Admin Support,entry,406,122,12.0,223,40.0
+Admin Support,expert,290,137,20.0,84,175.0
+Admin Support,intermediate,958,567,12.5,257,75.0
+Customer Service,entry,80,38,15.0,34,20.0
+Customer Service,expert,91,56,15.5,14,
+Customer Service,intermediate,279,170,14.0,55,300.0
+Data Science & Analytics,entry,43,14,,25,
+Data Science & Analytics,expert,181,107,60.0,41,300.0
+Data Science & Analytics,intermediate,254,107,40.0,109,150.0
+Design & Creative,entry,723,205,20.0,411,50.0
+Design & Creative,expert,1153,351,40.0,523,150.0
+Design & Creative,intermediate,3558,1223,28.0,1731,100.0
+Engineering & Architecture,entry,51,14,,23,
+Engineering & Architecture,expert,326,122,41.5,131,250.0
+Engineering & Architecture,intermediate,601,231,30.0,257,150.0
+IT & Networking,entry,8,4,,4,
+IT & Networking,expert,205,90,60.0,67,500.0
+IT & Networking,intermediate,182,89,40.0,64,200.0
+Legal,entry,17,6,,8,
+Legal,expert,162,57,150.0,56,300.0
+Legal,intermediate,222,105,55.0,72,200.0
+Sales & Marketing,entry,349,116,14.125,167,55.0
+Sales & Marketing,expert,1394,531,36.0,477,300.0
+Sales & Marketing,intermediate,2786,1348,20.0,877,150.0
+Translation,entry,149,33,20.0,102,20.0
+Translation,expert,84,35,30.0,34,50.0
+Translation,intermediate,202,102,20.0,73,50.0
+"Web, Mobile & Software Dev",entry,244,53,20.0,158,30.0
+"Web, Mobile & Software Dev",expert,1159,494,40.0,444,250.0
+"Web, Mobile & Software Dev",intermediate,1742,697,28.0,760,150.0
+Writing,entry,95,19,,62,100.0
+Writing,expert,241,84,53.5,101,200.0
+Writing,intermediate,443,147,30.0,223,100.0

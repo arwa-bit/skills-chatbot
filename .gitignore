@@ -1,0 +1,8 @@
+.env
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+.pytest_cache/
+eval/results.csv
+*.pbix
+upwork_jobs_sample.csv

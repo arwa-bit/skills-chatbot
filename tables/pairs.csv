@@ -1,0 +1,833 @@
+competence_a,competence_b,postings,n_rates,median_rate,n_budgets,median_budget
+Video Editing,Video Production,603.0,178.0,27.0,322.0,75.0
+Video Editing,Video Post-Editing,565.0,196.0,26.0,295.0,75.0
+Adobe Photoshop,Graphic Design,503.0,169.0,28.0,231.0,75.0
+Facebook,Social Media Marketing,497.0,235.0,20.0,161.0,200.0
+Adobe Illustrator,Graphic Design,486.0,141.0,28.0,249.0,100.0
+Adobe Premiere Pro,Video Editing,475.0,155.0,25.0,261.0,80.0
+Web Design,Web Development,422.0,122.0,30.0,212.0,150.0
+Marketing Strategy,Social Media Marketing,418.0,188.0,25.0,126.0,200.0
+Lead Generation,Sales,416.0,190.0,14.625,119.0,300.0
+Social Media Management,Social Media Marketing,380.0,175.0,20.0,127.0,150.0
+Instagram,Social Media Marketing,379.0,164.0,20.0,139.0,150.0
+Cold Calling,Sales,360.0,185.0,12.0,104.0,300.0
+Cold Calling,Lead Generation,346.0,184.0,15.0,86.0,150.0
+Adobe Illustrator,Adobe Photoshop,341.0,107.0,28.0,167.0,65.0
+Cold Calling,Telemarketing,338.0,202.0,12.0,94.0,177.5
+Internet Marketing,Social Media Marketing,319.0,141.0,20.0,98.0,150.0
+Adobe After Effects,Video Editing,311.0,94.0,27.0,167.0,90.0
+Cold Calling,Outbound Sales,302.0,170.0,12.0,81.0,300.0
+Administrative Support,Data Entry,298.0,192.0,13.125,69.0,80.0
+Web Development,WordPress,292.0,94.0,27.0,138.0,100.0
+Facebook,Instagram,287.0,128.0,20.0,99.0,160.0
+Adobe Premiere Pro,Video Post-Editing,283.0,94.0,25.0,159.0,80.0
+Video Post-Editing,Video Production,281.0,104.0,27.0,141.0,80.0
+Instagram,Social Media Management,279.0,127.0,20.0,92.0,150.0
+Administrative Support,Email Communication,278.0,198.0,15.0,47.0,150.0
+Graphic Design,Logo Design,273.0,74.0,29.0,157.0,100.0
+Outbound Sales,Sales,270.0,137.0,12.0,78.0,325.0
+Web Design,WordPress,254.0,69.0,28.0,134.0,150.0
+Sales,Telemarketing,245.0,133.0,12.0,74.0,387.0
+Lead Generation,Outbound Sales,242.0,117.0,14.25,69.0,170.0
+SEO Keyword Research,Search Engine Optimization,240.0,68.0,20.0,97.0,100.0
+Adobe After Effects,Adobe Premiere Pro,234.0,78.0,27.0,125.0,90.0
+Graphic Design,Web Design,232.0,93.0,30.0,100.0,200.0
+Motion Graphics,Video Editing,225.0,61.0,30.0,122.0,100.0
+Social Media Content Creation,Social Media Marketing,219.0,92.0,20.0,91.0,100.0
+Administrative Support,Customer Service,219.0,149.0,12.5,40.0,100.0
+Content Writing,Social Media Marketing,216.0,108.0,25.0,64.0,140.0
+Social Media Content Creation,Social Media Management,215.0,97.0,20.0,78.0,150.0
+Video Production,Videography,213.0,66.0,42.0,108.0,100.0
+Facebook,Internet Marketing,210.0,107.0,20.0,58.0,175.0
+Cold Calling,Scheduling,210.0,138.0,12.0,42.0,300.0
+Customer Service,Email Communication,208.0,141.0,12.0,36.0,200.0
+Outbound Sales,Telemarketing,206.0,118.0,12.0,62.0,175.0
+B2B Marketing,Lead Generation,205.0,83.0,20.0,74.0,200.0
+Administrative Support,Virtual Assistance,203.0,136.0,12.25,40.0,162.5
+Administrative Support,Communications,203.0,142.0,13.25,31.0,175.0
+Facebook,Marketing Strategy,197.0,94.0,21.0,60.0,250.0
+Adobe Premiere Pro,Video Production,197.0,66.0,27.0,109.0,70.0
+Facebook,Social Media Management,195.0,97.0,20.0,55.0,150.0
+Internet Marketing,Marketing Strategy,194.0,84.0,25.0,58.0,150.0
+Video Editing,Videography,193.0,62.0,36.5,100.0,100.0
+Data Entry,Email Communication,188.0,120.0,12.0,46.0,125.0
+Lead Generation,Telemarketing,187.0,106.0,13.25,52.0,150.0
+Communications,Email Communication,180.0,128.0,12.0,31.0,300.0
+Graphic Design,Illustration,179.0,59.0,30.0,81.0,100.0
+Instagram,Social Media Content Creation,177.0,80.0,19.0,65.0,125.0
+Data Entry,Microsoft Excel,177.0,90.0,15.0,54.0,38.61
+Voice Acting,Voice-Over,176.0,53.0,25.0,91.0,70.0
+PHP,Web Development,175.0,66.0,30.0,75.0,75.0
+HTML,Web Development,174.0,51.0,27.0,87.0,90.0
+SEO Backlinking,Search Engine Optimization,170.0,45.0,20.0,63.0,100.0
+B2B Marketing,Sales,169.0,72.0,16.5,53.0,300.0
+Graphic Design,Print Design,169.0,50.0,35.0,80.0,75.0
+Adobe After Effects,Video Production,167.0,52.0,27.0,92.0,100.0
+PHP,WordPress,167.0,57.0,30.0,80.0,77.5
+Adobe Illustrator,Logo Design,167.0,40.0,28.0,105.0,100.0
+Data Entry,Virtual Assistance,167.0,100.0,12.0,51.0,60.0
+Communications,Data Entry,164.0,112.0,11.5,31.0,60.0
+JavaScript,Web Development,164.0,57.0,30.0,80.0,100.0
+Adobe Illustrator,Illustration,163.0,52.0,28.0,78.0,57.5
+Cold Calling,Phone Communication,162.0,116.0,12.25,27.0,
+Adobe After Effects,Video Post-Editing,161.0,53.0,27.0,88.0,100.0
+Lead Generation,Social Media Marketing,161.0,70.0,25.0,47.0,200.0
+Adobe After Effects,Motion Graphics,160.0,40.0,34.0,94.0,122.5
+Customer Service,Customer Support,160.0,110.0,10.0,25.0,
+Customer Service,Data Entry,159.0,97.0,12.0,45.0,80.0
+Appointment Setting,Cold Calling,159.0,95.0,14.0,38.0,150.0
+Email Communication,Virtual Assistance,159.0,108.0,12.0,34.0,275.0
+Social Media Content,Social Media Management,159.0,79.0,20.0,53.0,100.0
+Lead Generation,List Building,158.0,58.0,12.0,62.0,100.0
+Lead Generation,Marketing Strategy,155.0,57.0,30.0,50.0,222.5
+Communications,Virtual Assistance,155.0,102.0,12.0,33.0,300.0
+Appointment Setting,Lead Generation,154.0,75.0,12.0,44.0,125.0
+Customer Service,Phone Communication,153.0,102.0,12.0,26.0,
+Sales,Scheduling,153.0,91.0,12.0,39.0,350.0
+Social Media Content,Social Media Content Creation,151.0,65.0,20.0,51.0,100.0
+Instagram,Social Media Content,150.0,65.0,20.0,55.0,150.0
+Content Writing,Copywriting,150.0,71.0,35.0,52.0,100.0
+Social Media Content,Social Media Marketing,150.0,69.0,20.0,54.0,150.0
+Explainer Video,Video Editing,149.0,46.0,27.5,69.0,70.0
+Scheduling,Telemarketing,146.0,92.0,11.0,35.0,150.0
+CSS,Web Development,146.0,33.0,24.0,84.0,60.0
+Adobe Photoshop,Photo Editing,146.0,35.0,35.0,74.0,57.5
+CSS,HTML,146.0,48.0,30.0,75.0,50.0
+B2B Marketing,Cold Calling,145.0,71.0,15.0,48.0,325.0
+Lead Generation,Scheduling,145.0,84.0,14.0,31.0,300.0
+JavaScript,PHP,142.0,51.0,32.0,63.0,60.0
+Phone Communication,Sales,142.0,85.0,12.0,35.0,500.0
+Content Writing,Creative Writing,141.0,56.0,30.0,57.0,92.0
+Google Ads,Google Analytics,140.0,69.0,30.0,43.0,215.0
+HTML,Web Design,138.0,35.0,28.0,75.0,100.0
+Communications,Customer Service,135.0,93.0,12.0,26.0,
+Accounting,Bookkeeping,134.0,75.0,20.0,38.0,100.0
+3D Design,3D Modeling,131.0,49.0,35.0,50.0,140.0
+Instagram,Marketing Strategy,131.0,52.0,20.0,49.0,250.0
+Data Entry,Lead Generation,131.0,54.0,12.0,51.0,50.0
+Email Marketing,Lead Generation,130.0,52.0,19.0,43.0,150.0
+Adobe Photoshop,Logo Design,130.0,37.0,28.0,75.0,100.0
+Marketing Strategy,Social Media Management,128.0,63.0,20.0,36.0,250.0
+SEO Backlinking,SEO Keyword Research,128.0,38.0,20.0,44.0,90.0
+Audio Editing,Video Editing,127.0,53.0,27.0,53.0,100.0
+Content Writing,Marketing Strategy,127.0,63.0,25.0,31.0,300.0
+Video Commercial,Video Editing,125.0,28.0,,68.0,87.5
+Phone Communication,Scheduling,124.0,91.0,10.0,21.0,
+Graphic Design,Video Editing,123.0,47.0,25.0,55.0,65.0
+Phone Communication,Telemarketing,123.0,87.0,12.0,24.0,
+CSS,JavaScript,123.0,43.0,30.0,62.0,82.5
+Adobe Illustrator,Print Design,122.0,33.0,35.0,59.0,100.0
+Outbound Sales,Scheduling,121.0,68.0,11.0,32.0,325.0
+Content Writing,English,120.0,47.0,28.0,52.0,90.0
+Administrative Support,Microsoft Excel,120.0,69.0,15.0,33.0,100.0
+English,Proofreading,119.0,32.0,28.0,67.0,150.0
+HTML,JavaScript,118.0,33.0,32.0,64.0,75.0
+AI-Generated Video,Video Editing,118.0,33.0,20.0,58.0,135.0
+Final Cut Pro,Video Editing,118.0,35.0,22.0,67.0,80.0
+Communications,Scheduling,118.0,90.0,12.0,13.0,
+Lead Generation,Market Research,116.0,48.0,17.5,38.0,177.5
+Communications,Lead Generation,116.0,67.0,13.5,29.0,
+Explainer Video,Video Production,115.0,38.0,30.0,52.0,67.5
+B2B Marketing,Outbound Sales,115.0,53.0,15.0,42.0,275.0
+Facebook,Social Media Content Creation,115.0,52.0,19.0,39.0,100.0
+Google Ads,Pay Per Click Advertising,114.0,61.0,25.0,33.0,500.0
+CSS,Web Design,114.0,19.0,,73.0,100.0
+Female,Male,113.0,29.0,,62.0,70.0
+Content Writing,Writing,113.0,36.0,28.0,51.0,120.0
+Motion Graphics,Video Production,112.0,26.0,,62.0,100.0
+Adobe Premiere Pro,Motion Graphics,112.0,33.0,30.0,67.0,100.0
+CSS,WordPress,111.0,29.0,,57.0,60.0
+Search Engine Optimization,Social Media Marketing,109.0,42.0,25.0,44.0,265.0
+Appointment Setting,Outbound Sales,109.0,52.0,14.0,34.0,150.0
+Customer Service,Phone Support,106.0,68.0,12.0,16.0,
+HTML5,JavaScript,105.0,36.0,30.0,51.0,120.0
+Accounting,Financial Accounting,104.0,54.0,25.0,31.0,100.0
+Graphic Design,Social Media Marketing,104.0,46.0,20.0,36.0,100.0
+HTML,WordPress,103.0,28.0,,49.0,60.0
+Social Media Marketing,Twitter/X Marketing,103.0,55.0,20.0,31.0,200.0
+Article Writing,Content Writing,102.0,34.0,30.0,43.0,200.0
+PHP,Web Design,101.0,33.0,30.0,50.0,100.0
+English,Writing,101.0,43.0,30.0,39.0,160.0
+Image Editing,Photo Editing,100.0,20.0,,54.0,30.0
+Male,Voice Acting,100.0,37.0,20.0,47.0,250.0
+Internet Marketing,Search Engine Optimization,100.0,34.0,25.0,39.0,140.0
+Adobe Photoshop,Illustration,100.0,31.0,32.0,49.0,75.0
+Graphic Design,Web Development,99.0,25.0,,56.0,200.0
+Facebook,Social Media Content,98.0,43.0,20.0,36.0,200.0
+Shopify,Shopify Templates,98.0,34.0,22.0,48.0,30.0
+On-Page SEO,Search Engine Optimization,97.0,34.0,22.5,38.0,100.0
+Business Development,Sales,97.0,31.0,25.0,40.0,200.0
+Customer Service,Sales,97.0,61.0,10.0,16.0,
+Appointment Setting,Telemarketing,96.0,55.0,12.0,30.0,100.0
+Bank Reconciliation,Bookkeeping,96.0,55.0,20.0,30.0,80.0
+Node.js,React,96.0,59.0,40.0,30.0,110.0
+Google Ads,PPC Campaign Setup & Management,96.0,45.0,28.0,28.0,
+English,Translation,95.0,38.0,25.0,36.0,60.0
+Email Communication,Scheduling,95.0,73.0,12.0,10.0,
+Customer Service,Virtual Assistance,95.0,67.0,11.0,18.0,
+Relationship Management,Sales,94.0,43.0,20.0,24.0,
+JavaScript,Python,94.0,40.0,47.0,42.0,125.0
+B2B Marketing,Telemarketing,94.0,43.0,15.0,33.0,350.0
+Instagram Reels,Video Editing,93.0,38.0,20.0,45.0,100.0
+Shopify,Web Design,93.0,34.0,25.0,41.0,200.0
+Social Media Marketing,Video Editing,93.0,41.0,25.0,36.0,85.0
+Content Writing,Social Media Management,92.0,45.0,20.0,28.0,
+JavaScript,React,92.0,49.0,47.0,35.0,120.0
+Shopify,Web Development,92.0,39.0,25.0,34.0,97.5
+Google Analytics,Search Engine Optimization,91.0,34.0,25.0,36.0,200.0
+Lead Generation,Prospect List,91.0,30.0,10.0,38.0,99.995
+Adobe Photoshop,Print Design,91.0,30.0,33.5,40.0,100.0
+Brand Identity & Guidelines,Graphic Design,91.0,23.0,,52.0,200.0
+Video Post-Editing,Videography,90.0,38.0,27.0,43.0,70.0
+Motion Graphics,Video Post-Editing,90.0,25.0,,55.0,100.0
+Content Writing,Instagram,89.0,42.0,17.5,32.0,127.5
+Content Writing,Search Engine Optimization,89.0,40.0,25.0,21.0,
+JavaScript,Node.js,89.0,51.0,40.0,31.0,60.0
+Facebook,Twitter/X Marketing,89.0,47.0,20.0,26.0,
+UGC,Video Production,88.0,4.0,,77.0,55.0
+Bookkeeping,Intuit QuickBooks,87.0,46.0,20.0,31.0,100.0
+CSS,PHP,87.0,25.0,,43.0,50.0
+Animation,Motion Graphics,87.0,31.0,35.0,32.0,100.0
+Appointment Setting,Sales,87.0,38.0,12.0,32.0,300.0
+Animation,Video Editing,87.0,26.0,,41.0,80.0
+Adobe Premiere Pro,Final Cut Pro,87.0,25.0,,51.0,75.0
+Creative Writing,Writing,87.0,30.0,36.0,43.0,160.0
+HTML,PHP,86.0,28.0,,37.0,50.0
+Video Commercial,Video Production,86.0,16.0,,51.0,100.0
+B2B Lead Generation,Lead Generation,86.0,28.0,,34.0,67.5
+HTML5,PHP,85.0,26.0,,38.0,100.0
+SEO Audit,Search Engine Optimization,85.0,33.0,20.0,34.0,110.0
+Cold Calling,Communications,85.0,59.0,18.0,15.0,
+Graphic Design,Layout Design,84.0,28.0,,40.0,100.0
+Graphic Design,Photo Editing,84.0,29.0,,37.0,60.0
+Android,iOS,83.0,21.0,,47.0,300.0
+3D Modeling,3D Rendering,83.0,34.0,35.0,31.0,220.0
+Social Media Engagement,Social Media Marketing,82.0,41.0,20.0,21.0,
+API,JavaScript,82.0,34.0,40.0,37.0,100.0
+Customer Service,Scheduling,82.0,60.0,10.0,14.0,
+Lead Generation,Phone Communication,82.0,56.0,12.0,11.0,
+Business Development,Lead Generation,82.0,28.0,,28.0,
+Adobe InDesign,Graphic Design,82.0,23.0,,40.0,95.0
+HTML5,Web Development,81.0,24.0,,37.0,100.0
+Outbound Sales,Phone Communication,80.0,52.0,12.75,15.0,
+Marketing Strategy,Search Engine Optimization,80.0,34.0,25.0,29.0,
+Content Creation,UGC,80.0,3.0,,69.0,70.0
+Adobe Photoshop,Image Editing,80.0,19.0,,42.0,35.0
+Android App Development,Mobile App Development,80.0,27.0,,38.0,112.5
+Email Marketing,Marketing Strategy,80.0,40.0,35.0,24.0,
+Google Ads,Social Media Marketing,79.0,33.0,30.0,27.0,
+2D Animation,Motion Graphics,79.0,23.0,,42.0,72.5
+Voice Acting,Voice Talent,79.0,41.0,20.0,36.0,70.0
+2D Animation,Animation,79.0,29.0,,32.0,62.5
+Facebook,Google Ads,78.0,36.0,25.0,29.0,
+Female,Voice Acting,78.0,29.0,,35.0,500.0
+Email Communication,Lead Generation,77.0,43.0,13.0,19.0,
+Customer Support,Email Communication,77.0,55.0,10.0,9.0,
+Architectural Design,Autodesk AutoCAD,77.0,22.0,,39.0,100.0
+API Integration,Python,77.0,33.0,40.0,29.0,
+Search Engine Optimization,Web Design,77.0,20.0,,36.0,300.0
+Accounting,Bank Reconciliation,77.0,43.0,20.0,23.0,
+Brand Identity & Guidelines,Logo Design,76.0,15.0,,46.0,200.0
+Graphic Design,Social Media Imagery,76.0,29.0,,29.0,
+Administrative Support,Scheduling,76.0,59.0,11.0,7.0,
+Email Communication,Phone Communication,76.0,50.0,14.5,13.0,
+Internet Marketing,Lead Generation,76.0,26.0,,28.0,
+On-Page SEO,SEO Keyword Research,76.0,27.0,,28.0,
+Male,Voice-Over,76.0,22.0,,37.0,500.0
+Google Ads,Internet Marketing,76.0,34.0,22.5,28.0,
+Accounting,Tax Preparation,76.0,42.0,50.0,16.0,
+Explainer Video,Video Post-Editing,75.0,28.0,,33.0,50.0
+Machine Learning,Python,75.0,41.0,50.0,22.0,
+Off-Page SEO,SEO Backlinking,75.0,13.0,,39.0,100.0
+Mobile App Development,iOS Development,75.0,28.0,,33.0,300.0
+Communications,Sales,75.0,45.0,15.0,17.0,
+Audio Editing,Video Post-Editing,75.0,29.0,,32.0,100.0
+API Integration,JavaScript,75.0,34.0,33.5,27.0,
+List Building,Prospect List,75.0,25.0,,31.0,75.0
+API,Python,74.0,39.0,38.0,26.0,
+Voice Acting,Voice Recording,73.0,50.0,20.0,20.0,
+Lead Generation,Relationship Management,73.0,31.0,25.0,17.0,
+WooCommerce,WordPress,73.0,19.0,,39.0,120.0
+Content Writing,Facebook,73.0,36.0,20.0,23.0,
+Final Cut Pro,Video Post-Editing,73.0,19.0,,46.0,70.0
+Facebook Advertising,Social Media Marketing,73.0,28.0,,24.0,
+JavaScript,WordPress,72.0,25.0,,35.0,35.0
+Adobe Photoshop,Web Design,72.0,31.0,30.0,27.0,
+Landing Page,Web Design,72.0,24.0,,32.0,60.0
+JavaScript,Web Design,72.0,21.0,,39.0,100.0
+Proofreading,Translation,71.0,30.0,25.5,30.0,125.0
+Graphic Design,Video Production,71.0,25.0,,32.0,40.0
+Web Design,Wix,71.0,14.0,,43.0,25.0
+Video Editing,Video Editing Services,71.0,24.0,,38.0,57.5
+Graphic Design,WordPress,71.0,22.0,,30.0,212.5
+Customer Service,English,71.0,46.0,13.0,19.0,
+Character Design,Illustration,71.0,19.0,,36.0,200.0
+Layout Design,Print Design,71.0,18.0,,34.0,110.0
+Artificial Intelligence,Python,71.0,40.0,47.5,23.0,
+Search Engine Optimization,WordPress,70.0,26.0,,32.0,181.0
+Email Marketing,Marketing Automation,70.0,21.0,,35.0,50.0
+Social Media Video,Video Editing,70.0,25.0,,34.0,100.0
+Data Entry,Market Research,70.0,17.0,,37.0,80.0
+API Integration,Node.js,70.0,40.0,36.5,25.0,
+Administrative Support,Phone Communication,70.0,51.0,10.0,9.0,
+Legal Consulting,Legal Writing,70.0,25.0,,29.0,
+Organic Traffic Growth,Search Engine Optimization,70.0,27.0,,25.0,
+Google Analytics,SEO Keyword Research,70.0,33.0,26.0,22.0,
+Artificial Intelligence,Machine Learning,70.0,35.0,52.0,26.0,
+Corporate Law,Legal Consulting,70.0,24.0,,29.0,
+Animation,Video Production,69.0,19.0,,35.0,80.0
+Google Ads,Marketing Strategy,69.0,30.0,25.0,25.0,
+Adobe After Effects,Explainer Video,69.0,22.0,,36.0,65.0
+Video Editing,Video Editing Software,69.0,22.0,,31.0,100.0
+Creative Writing,English,68.0,24.0,,34.0,160.0
+Adobe Premiere Pro,Explainer Video,68.0,22.0,,35.0,50.0
+Email Communication,Email Marketing,68.0,34.0,25.0,19.0,
+Instagram,TikTok,68.0,31.0,20.0,22.0,
+Google Ads,Search Engine Optimization,68.0,26.0,,24.0,
+Adobe After Effects,Animation,67.0,17.0,,36.0,100.0
+Search Engine Optimization,Web Development,67.0,22.0,,25.0,
+Adobe Illustrator,Adobe InDesign,67.0,19.0,,33.0,100.0
+SEO Audit,SEO Keyword Research,67.0,27.0,,27.0,
+Social Media Advertising,Social Media Marketing,67.0,25.0,,24.0,
+Instagram,Video Editing,67.0,33.0,22.0,28.0,
+3D Design,3D Rendering,67.0,29.0,,24.0,
+Autodesk AutoCAD,CAD,67.0,25.0,,25.0,
+Accounting,Intuit QuickBooks,66.0,33.0,20.0,23.0,
+Content Writing,Graphic Design,66.0,25.0,,32.0,100.0
+Organic Traffic Growth,SEO Keyword Research,66.0,24.0,,27.0,
+Administrative Support,Executive Support,66.0,50.0,13.5,8.0,
+Photo Editing,Photo Retouching,66.0,16.0,,29.0,
+PPC Campaign Setup & Management,Pay Per Click Advertising,66.0,31.0,24.0,21.0,
+Bookkeeping,Financial Accounting,66.0,37.0,20.0,17.0,
+Campaign Management,Social Media Marketing,65.0,24.0,,27.0,
+Data Entry,Scheduling,65.0,50.0,10.0,7.0,
+Graphic Design,Instagram,65.0,27.0,,24.0,
+Voice Recording,Voice Talent,65.0,46.0,20.0,19.0,
+Email Campaign Setup,Email Marketing,65.0,26.0,,26.0,
+Data Entry,Microsoft Word,65.0,43.0,15.0,18.0,
+CSS,HTML5,64.0,19.0,,33.0,100.0
+Social Media Marketing,TikTok,64.0,25.0,,27.0,
+HTML5,Web Design,64.0,14.0,,35.0,200.0
+CapCut,Video Editing,64.0,31.0,20.0,27.0,
+API,API Integration,64.0,27.0,,24.0,
+2D Animation,Video Editing,64.0,17.0,,35.0,75.0
+Audio Editing,Video Production,64.0,26.0,,29.0,
+Google Ads,Search Engine Marketing,64.0,26.0,,24.0,
+Customer Service,Online Chat Support,63.0,44.0,13.5,11.0,
+Facebook,Lead Generation,63.0,28.0,,20.0,
+Bank Reconciliation,Intuit QuickBooks,62.0,35.0,20.0,18.0,
+Figma,Web Design,62.0,27.0,,27.0,
+Social Media Engagement,Social Media Management,62.0,31.0,20.0,19.0,
+Android App Development,iOS Development,62.0,19.0,,27.0,
+HTML,Shopify,62.0,26.0,,23.0,
+AI-Generated Video,Video Production,62.0,12.0,,35.0,50.0
+Video Editing,YouTube Video,62.0,20.0,,27.0,
+Administrative Support,Microsoft Word,62.0,45.0,15.0,13.0,
+Legal Consulting,Legal Research,62.0,27.0,,23.0,
+Adobe Premiere Pro,Audio Editing,61.0,29.0,,23.0,
+API Integration,React,61.0,35.0,40.0,17.0,
+CPA,Tax Preparation,61.0,25.0,,20.0,
+Scheduling,Virtual Assistance,61.0,46.0,11.5,8.0,
+Data Entry,Phone Communication,61.0,43.0,12.0,12.0,
+Explainer Video,Motion Graphics,61.0,14.0,,33.0,100.0
+Off-Page SEO,Search Engine Optimization,60.0,13.0,,28.0,
+Google Ads,Lead Generation,60.0,21.0,,21.0,
+Content Strategy,Social Media Marketing,60.0,30.0,20.0,21.0,
+Autodesk AutoCAD,Drafting,60.0,17.0,,28.0,
+Voice Acting,Voice-Over Recording,60.0,19.0,,33.0,200.0
+DaVinci Resolve,Video Editing,60.0,18.0,,33.0,60.0
+Communications,Phone Communication,59.0,49.0,15.0,6.0,
+B2B Marketing,Scheduling,59.0,29.0,,20.0,
+Customer Support,Phone Support,59.0,39.0,10.0,12.0,
+Responsive Design,Web Design,59.0,19.0,,29.0,
+Mobile App Development,iOS,59.0,16.0,,32.0,375.0
+Organic Traffic Growth,SEO Backlinking,59.0,20.0,,19.0,
+Microsoft Excel,Microsoft Word,58.0,39.0,15.0,13.0,
+Cold Calling,Customer Service,58.0,42.0,11.0,9.0,
+US English Dialect,Voice Acting,58.0,30.0,20.0,18.0,
+Copywriting,Marketing Strategy,58.0,27.0,,18.0,
+Customer Service,Email Support,58.0,41.0,8.0,4.0,
+Adobe Photoshop,Video Editing,58.0,22.0,,30.0,100.0
+Adobe Illustrator,Brand Identity & Guidelines,58.0,10.0,,36.0,175.0
+Adobe InDesign,Adobe Photoshop,58.0,22.0,,23.0,
+Appointment Setting,Scheduling,57.0,37.0,12.0,13.0,
+Legal Research,Legal Writing,57.0,23.0,,23.0,
+Copywriting,Creative Writing,57.0,32.0,42.5,16.0,
+Female,Voice-Over,57.0,15.0,,26.0,
+Instagram Marketing,Social Media Marketing,56.0,24.0,,17.0,
+2D Animation,Adobe After Effects,56.0,14.0,,30.0,100.0
+Google Analytics,Pay Per Click Advertising,56.0,31.0,25.0,16.0,
+Adobe InDesign,Print Design,56.0,15.0,,27.0,
+Photo Editing,Photography,56.0,10.0,,35.0,350.0
+Functional Testing,Manual Testing,55.0,12.0,,32.0,195.0
+Customer Service,Telemarketing,55.0,35.0,10.0,14.0,
+B2B Lead Generation,Cold Calling,55.0,24.0,,19.0,
+Banner Ad Design,Graphic Design,55.0,15.0,,26.0,
+On-Page SEO,SEO Audit,55.0,23.0,,22.0,
+Email Communication,Microsoft Excel,55.0,33.0,12.5,13.0,
+Legal,Legal Consulting,55.0,18.0,,22.0,
+Architectural Design,Drafting,55.0,17.0,,23.0,
+On-Page SEO,SEO Backlinking,55.0,20.0,,19.0,
+Canva,Graphic Design,54.0,23.0,,21.0,
+Phone Communication,Phone Support,54.0,33.0,12.0,11.0,
+Squarespace,Web Design,54.0,10.0,,31.0,50.0
+Email Communication,Sales,54.0,30.0,14.5,13.0,
+Android,Mobile App Development,54.0,15.0,,32.0,300.0
+Web Development,Wix,54.0,10.0,,32.0,17.5
+Communications,English,54.0,33.0,25.0,18.0,
+Content Writing,Social Media Content Creation,54.0,18.0,,22.0,
+Candidate Sourcing,Recruiting,54.0,31.0,20.0,15.0,
+Customer Support,Email Support,54.0,37.0,9.0,5.0,
+Python,React,53.0,34.0,48.5,16.0,
+Graphic Design,Motion Graphics,53.0,20.0,,21.0,
+HTML,HTML5,53.0,16.0,,26.0,
+Google Analytics,PPC Campaign Setup & Management,53.0,26.0,,19.0,
+SEO Audit,SEO Backlinking,53.0,19.0,,20.0,
+Figma,Graphic Design,53.0,25.0,,19.0,
+API,Node.js,53.0,27.0,,20.0,
+Manual Testing,Mobile App Testing,52.0,8.0,,37.0,45.0
+Image Editing,Photo Retouching,52.0,12.0,,21.0,
+Blog Writing,Content Writing,52.0,21.0,,18.0,
+Adobe InDesign,Layout Design,52.0,15.0,,23.0,
+Business Development,Relationship Management,52.0,22.0,,12.0,
+Customer Support,Online Chat Support,52.0,34.0,15.0,10.0,
+Administrative Support,Customer Support,52.0,38.0,10.0,9.0,
+Balance Sheet,Bookkeeping,52.0,29.0,,18.0,
+Campaign Management,Marketing Strategy,52.0,21.0,,19.0,
+Video Editing,YouTube Shorts,52.0,18.0,,29.0,
+Video Editing,Video Editing & Production,52.0,16.0,,29.0,
+Ecommerce Website Development,Shopify,52.0,21.0,,22.0,
+Data Entry,English,52.0,27.0,,21.0,
+Data Entry,List Building,52.0,13.0,,25.0,
+Facebook,Facebook Advertising,51.0,21.0,,16.0,
+Video Commercial,Video Post-Editing,51.0,15.0,,29.0,
+Node.js,Python,51.0,28.0,,18.0,
+Social Media Management,Video Editing,51.0,27.0,,19.0,
+API,Web Development,51.0,24.0,,20.0,
+Cold Calling,List Building,51.0,25.0,,14.0,
+Facebook Ads Manager,Facebook Advertising,51.0,19.0,,21.0,
+Documentary,Video Editing,51.0,9.0,,36.0,100.0
+Drawing,Illustration,51.0,10.0,,26.0,
+Accounting,CPA,51.0,20.0,,14.0,
+Price & Quote Negotiation,Sales,51.0,16.0,,12.0,
+Google Ads,SEO Keyword Research,51.0,25.0,,14.0,
+Copywriting,English,50.0,24.0,,20.0,
+Voice Talent,Voice-Over,50.0,16.0,,30.0,67.5
+SEO Writing,Search Engine Optimization,50.0,16.0,,19.0,
+Communications,Project Management,50.0,39.0,25.0,6.0,
+Email Communication,Executive Support,50.0,35.0,14.0,6.0,
+Campaign Management,Google Ads,50.0,19.0,,15.0,
+Voice Recording,Voice-Over Recording,50.0,27.0,,20.0,
+Accounting Basics,Bookkeeping,50.0,23.0,,21.0,
+High-Ticket Closing,Sales,50.0,19.0,,13.0,
+Web Development,WooCommerce,50.0,14.0,,23.0,
+Illustration,Logo Design,49.0,17.0,,24.0,
+Influencer Marketing,Social Media Marketing,49.0,20.0,,17.0,
+Content Strategy,Social Media Management,49.0,27.0,,15.0,
+Marketing Strategy,Social Media Content Creation,49.0,23.0,,12.0,
+Social Media Content Creation,Social Media Engagement,49.0,24.0,,11.0,
+Data Scraping,Lead Generation,49.0,13.0,,25.0,
+Content Creation,Social Media Content Creation,49.0,6.0,,32.0,125.0
+Email Marketing,Social Media Marketing,49.0,28.0,,9.0,
+Social Media Management,TikTok,49.0,23.0,,16.0,
+Adobe Photoshop,Photo Retouching,49.0,18.0,,20.0,
+Customer Service,Lead Generation,49.0,32.0,12.0,10.0,
+Google Ads,Google Tag Manager,48.0,23.0,,17.0,
+Canva,Social Media Marketing,48.0,29.0,,13.0,
+Adobe Illustrator,Layout Design,48.0,13.0,,22.0,
+CAD,Drafting,48.0,12.0,,21.0,
+Content Writing,Social Media Content,48.0,17.0,,17.0,
+UGC,Video Editing,48.0,4.0,,41.0,55.0
+Marketing Strategy,Sales,48.0,14.0,,16.0,
+Campaign Optimization,Google Ads,48.0,19.0,,13.0,
+React,TypeScript,48.0,25.0,,14.0,
+Social Media Marketing,YouTube Marketing,48.0,13.0,,27.0,
+Social Media Content Creation,Video Editing,48.0,19.0,,26.0,
+Functional Testing,Web Testing,48.0,19.0,,24.0,
+Content Creation,Social Media Marketing,48.0,12.0,,30.0,150.0
+Functional Testing,Software QA,48.0,15.0,,29.0,
+Functional Testing,Mobile App Testing,48.0,15.0,,28.0,
+Google Analytics,Google Tag Manager,47.0,23.0,,17.0,
+Elementor,WordPress,47.0,9.0,,34.0,175.0
+Photography,Videography,47.0,12.0,,24.0,
+Content Strategy,Instagram,47.0,24.0,,15.0,
+Copy Editing,Proofreading,47.0,12.0,,27.0,
+Video Editing & Production,Video Editing Services,47.0,13.0,,28.0,
+Facebook Advertising,Instagram,47.0,19.0,,15.0,
+MySQL,PHP,47.0,10.0,,29.0,
+Appointment Setting,B2B Lead Generation,47.0,17.0,,20.0,
+Copywriting,Social Media Marketing,47.0,25.0,,16.0,
+List Building,Market Research,47.0,13.0,,17.0,
+Graphic Design,HTML,47.0,16.0,,18.0,
+Facebook,Graphic Design,47.0,19.0,,18.0,
+Facebook Advertising,Social Media Advertising,46.0,19.0,,13.0,
+Media Relations,Public Relations,46.0,20.0,,14.0,
+Video Editing Services,Video Post-Editing,46.0,15.0,,25.0,
+Adobe After Effects,Graphic Design,46.0,16.0,,24.0,
+React,Web Development,46.0,16.0,,22.0,
+Instagram,Social Media Advertising,46.0,17.0,,18.0,
+Social Media Content Creation,TikTok,46.0,21.0,,21.0,
+Administrative Support,Lead Generation,46.0,28.0,,11.0,
+Article Writing,Writing,46.0,17.0,,22.0,
+Customer Satisfaction,Customer Service,46.0,35.0,10.0,2.0,
+API Integration,Web Development,46.0,22.0,,15.0,
+Video Editing Deliverables,Video Editing Services,46.0,16.0,,25.0,
+Email Communication,Email Support,45.0,30.0,11.5,8.0,
+HTML5,WordPress,45.0,9.0,,21.0,
+Executive Support,Virtual Assistance,45.0,35.0,12.0,7.0,
+Contract Law,Legal Consulting,45.0,15.0,,21.0,
+Canva,Instagram,45.0,23.0,,15.0,
+Partnership Development,Sales,45.0,12.0,,14.0,
+English,Phone Communication,45.0,33.0,15.0,7.0,
+Accounting,Balance Sheet,45.0,24.0,,15.0,
+B2B Lead Generation,Sales,45.0,16.0,,15.0,
+Custom Graphics,Graphic Design,44.0,15.0,,13.0,
+Copywriting,Writing,44.0,18.0,,16.0,
+Lead Generation,Partnership Development,44.0,12.0,,15.0,
+Instagram,Social Media Engagement,44.0,28.0,,7.0,
+Balance Sheet,Bank Reconciliation,44.0,28.0,,12.0,
+Photo Editing,Photo Manipulation,44.0,8.0,,22.0,
+Web Design,Website,44.0,13.0,,27.0,
+Customer Relationship Management,Lead Generation,44.0,20.0,,21.0,
+Voice Recording,Voice-Over,44.0,17.0,,24.0,
+Shopify,Shopify Theme,44.0,11.0,,26.0,
+3D Design,CAD,44.0,15.0,,18.0,
+Social Media Marketing,TikTok Marketing,44.0,14.0,,23.0,
+3D Modeling,Autodesk AutoCAD,44.0,14.0,,20.0,
+Appointment Setting,Phone Communication,44.0,32.0,12.0,6.0,
+Landing Page,Web Development,43.0,16.0,,18.0,
+English,Video Editing,43.0,17.0,,21.0,
+Manual Testing,Software QA,43.0,13.0,,25.0,
+Marketing Strategy,Social Media Content,43.0,20.0,,12.0,
+Adobe Premiere Pro,DaVinci Resolve,43.0,14.0,,21.0,
+Communications,Executive Support,43.0,31.0,14.5,5.0,
+3D Modeling,Blender,43.0,9.0,,25.0,
+Google Analytics,Search Engine Marketing,43.0,22.0,,14.0,
+Email Communication,Microsoft Word,43.0,30.0,15.0,9.0,
+Facebook Advertising,Google Ads,43.0,21.0,,14.0,
+List Building,Outbound Sales,43.0,18.0,,15.0,
+Legal,Legal Writing,43.0,16.0,,20.0,
+Instagram,Instagram Story,43.0,17.0,,19.0,
+Audio Editing,Audio Production,43.0,14.0,,20.0,
+Content Creation,Video Production,43.0,2.0,,39.0,80.0
+Adobe Premiere Pro,Videography,42.0,15.0,,24.0,
+Animation,Graphic Design,42.0,16.0,,15.0,
+3D Modeling,CAD,42.0,12.0,,21.0,
+3D Modeling,Product Design,42.0,15.0,,15.0,
+Cartoon Art,Illustration,42.0,12.0,,25.0,
+Education,Video Editing,42.0,21.0,,18.0,
+Content Writing,SEO Writing,42.0,17.0,,12.0,
+Content Writing,Lead Generation,42.0,20.0,,11.0,
+B2B Lead Generation,Outbound Sales,42.0,16.0,,17.0,
+Image Editing,Photo Manipulation,42.0,8.0,,21.0,
+On-Page SEO,Organic Traffic Growth,42.0,14.0,,17.0,
+Canva,Social Media Management,41.0,26.0,,11.0,
+Facebook Advertising,Marketing Strategy,41.0,13.0,,15.0,
+Audio Production,Voice Acting,41.0,17.0,,18.0,
+List Building,Sales,41.0,25.0,,8.0,
+English,Voice Acting,41.0,18.0,,20.0,
+Data Entry,Online Research,41.0,15.0,,19.0,
+Candidate Interviewing,Recruiting,41.0,27.0,,9.0,
+Next.js,React,41.0,17.0,,13.0,
+Voice-Over,Voice-Over Recording,41.0,13.0,,22.0,
+Campaign Management,Campaign Optimization,41.0,17.0,,13.0,
+Appointment Scheduling,Cold Calling,41.0,26.0,,6.0,
+Shopify,Shopify Development,41.0,12.0,,24.0,
+Cold Call,Cold Calling,41.0,20.0,,13.0,
+Architectural Design,CAD,41.0,13.0,,18.0,
+Administrative Support,Project Management,41.0,29.0,,4.0,
+Acting,UGC,41.0,1.0,,39.0,55.0
+Administrative Support,Social Media Marketing,41.0,28.0,,7.0,
+Adobe Premiere Pro,Video Commercial,41.0,8.0,,26.0,
+Adobe Photoshop,Brand Identity & Guidelines,41.0,13.0,,19.0,
+Sales,Sales Development,40.0,16.0,,5.0,
+Architectural Design,Architectural Rendering,40.0,7.0,,16.0,
+Customer Satisfaction,Customer Support,40.0,31.0,10.0,2.0,
+Instagram Story,Social Media Management,40.0,13.0,,21.0,
+Web Design,Website Redesign,40.0,11.0,,24.0,
+Facebook,Social Media Advertising,40.0,16.0,,13.0,
+Social Media Content Creation,Social Media Marketing Strategy,40.0,19.0,,10.0,
+Bookkeeping,Data Entry,40.0,28.0,,4.0,
+Video Editing Software,Video Post-Editing,40.0,16.0,,12.0,
+SEO Performance,Search Engine Optimization,40.0,19.0,,12.0,
+API,React,40.0,20.0,,17.0,
+2D Animation,Video Production,40.0,10.0,,21.0,
+3D Animation,Animation,40.0,11.0,,17.0,
+Adobe Photoshop,Layout Design,39.0,12.0,,19.0,
+Business Development,Partnership Development,39.0,16.0,,10.0,
+Graphic Design,Packaging Design,39.0,12.0,,19.0,
+Tax Law,Tax Preparation,39.0,15.0,,11.0,
+Node.js,Web Development,39.0,20.0,,13.0,
+PHP,WooCommerce,39.0,11.0,,20.0,
+Email Marketing,Internet Marketing,39.0,16.0,,14.0,
+Data Entry,Social Media Marketing,39.0,26.0,,10.0,
+Lead Generation,Marketing Automation,39.0,14.0,,19.0,
+Article Writing,Creative Writing,39.0,19.0,,14.0,
+Squarespace,Web Development,39.0,7.0,,20.0,
+Market Research,Sales,39.0,14.0,,16.0,
+Cold Calling,Data Entry,39.0,24.0,,9.0,
+Instagram,Lead Generation,39.0,14.0,,13.0,
+Audio Production,Voice-Over,39.0,16.0,,18.0,
+English,Sales,39.0,22.0,,13.0,
+Adobe Premiere Pro,CapCut,39.0,21.0,,14.0,
+Adobe After Effects,Video Commercial,39.0,7.0,,25.0,
+Color Grading,Video Editing,39.0,11.0,,23.0,
+3D Modeling,SolidWorks,39.0,15.0,,19.0,
+Organic Traffic Growth,SEO Audit,39.0,19.0,,11.0,
+Facebook Advertising,Lead Generation,39.0,15.0,,14.0,
+AI Agent Development,Python,39.0,15.0,,16.0,
+Campaign Management,Facebook,39.0,16.0,,13.0,
+Sales,Social Media Marketing,39.0,15.0,,10.0,
+Communication Etiquette,Customer Service,39.0,32.0,10.0,2.0,
+Facebook Ads Manager,Google Ads,39.0,23.0,,8.0,
+Partnership Development,Relationship Management,39.0,13.0,,11.0,
+B2B Marketing,Market Research,38.0,17.0,,13.0,
+Instagram Marketing,Social Media Management,38.0,16.0,,13.0,
+Instagram Reels,Video Post-Editing,38.0,20.0,,15.0,
+Corporate Law,Legal Research,38.0,16.0,,15.0,
+B2B Lead Generation,B2B Marketing,38.0,10.0,,19.0,
+Outbound Sales,Sales Development,38.0,16.0,,13.0,
+Photo Editing,Video Editing,38.0,10.0,,21.0,
+HTML,Shopify Templates,38.0,18.0,,15.0,
+Appointment Setting,Outbound Call,38.0,24.0,,6.0,
+Sales,Sales Call,38.0,17.0,,12.0,
+Market Research,Marketing Strategy,38.0,14.0,,14.0,
+Acting,Video Production,38.0,2.0,,35.0,55.0
+Communications,Outbound Sales,38.0,20.0,,11.0,
+Sales,Sales & Marketing,38.0,10.0,,15.0,
+TikTok,TikTok Marketing,38.0,14.0,,19.0,
+YouTube Development,YouTube Marketing,38.0,10.0,,24.0,
+Graphic Design,Infographic,38.0,15.0,,15.0,
+Adobe After Effects,Audio Editing,38.0,16.0,,13.0,
+Article Writing,English,38.0,14.0,,16.0,
+AI SEO,Search Engine Optimization,38.0,16.0,,11.0,
+Data Scraping,List Building,38.0,12.0,,17.0,
+Bug Reports,Functional Testing,38.0,10.0,,24.0,
+Instagram Story,Social Media Marketing,38.0,18.0,,17.0,
+Corporate Tax,Tax Preparation,38.0,19.0,,7.0,
+Tax Preparation,Tax Return,38.0,13.0,,12.0,
+Python,Web Development,38.0,17.0,,18.0,
+Content Writing,Data Entry,38.0,24.0,,10.0,
+Instagram,Internet Marketing,38.0,10.0,,19.0,
+Full-Stack Development,React,38.0,22.0,,14.0,
+Accounting Software,Bookkeeping,37.0,19.0,,16.0,
+Social Media Advertising,Social Media Management,37.0,16.0,,15.0,
+Adobe Illustrator,Packaging Design,37.0,10.0,,19.0,
+Off-Page SEO,SEO Keyword Research,37.0,6.0,,19.0,
+Photo Color Correction,Photo Editing,37.0,5.0,,18.0,
+Instagram,Instagram Marketing,37.0,15.0,,13.0,
+B2B Marketing,List Building,37.0,12.0,,17.0,
+Contract Law,Corporate Law,37.0,11.0,,18.0,
+Corporate Law,Legal Writing,37.0,12.0,,17.0,
+Shopify Templates,Web Design,37.0,13.0,,18.0,
+Internet Marketing,Social Media Management,37.0,17.0,,12.0,
+Adobe Illustrator,Video Editing,37.0,8.0,,20.0,
+Landing Page,WordPress,37.0,14.0,,17.0,
+Lead Generation,LinkedIn Lead Generation,37.0,17.0,,14.0,
+Shopify Templates,Web Development,37.0,17.0,,16.0,
+SEO Keyword Research,SEO Performance,37.0,16.0,,13.0,
+Cold Calling,Email Communication,37.0,22.0,,7.0,
+Market Research,Prospect List,37.0,11.0,,14.0,
+AI Agent Development,API Integration,37.0,16.0,,16.0,
+User Experience Design,User Interface Design,37.0,16.0,,14.0,
+Communications,Telemarketing,36.0,21.0,,13.0,
+Graphic Design,Marketing Strategy,36.0,14.0,,13.0,
+Node.js,TypeScript,36.0,19.0,,14.0,
+Adobe Photoshop,Social Media Imagery,36.0,11.0,,14.0,
+Graphic Design,Social Media Management,36.0,16.0,,11.0,
+Content Writing,Internet Marketing,36.0,15.0,,10.0,
+Instagram Story,Social Media Content Creation,36.0,14.0,,16.0,
+Email Marketing,Klaviyo,36.0,16.0,,13.0,
+Facebook Marketing,Social Media Marketing,36.0,16.0,,14.0,
+Documentary,Video Production,36.0,8.0,,24.0,
+Facebook,Search Engine Optimization,36.0,15.0,,16.0,
+API Integration,PostgreSQL,36.0,15.0,,14.0,
+Voice Talent,Voice-Over Recording,36.0,13.0,,21.0,
+Lead Generation,Sales Development,36.0,12.0,,10.0,
+Internet Marketing,Pay Per Click Advertising,36.0,20.0,,12.0,
+Creative Writing,Scriptwriting,36.0,12.0,,16.0,
+API Integration,Full-Stack Development,35.0,15.0,,13.0,
+Packaging Design,Print Design,35.0,9.0,,17.0,
+Appointment Setting,B2B Marketing,35.0,14.0,,15.0,
+Accounts Payable,Bookkeeping,35.0,25.0,,5.0,
+Email Support,Online Chat Support,35.0,25.0,,4.0,
+Email Communication,Online Chat Support,35.0,26.0,,5.0,
+Data Entry,Sales,35.0,22.0,,9.0,
+Lead Generation,Sales & Marketing,35.0,13.0,,12.0,
+Smartphone,iOS,35.0,10.0,,19.0,
+Android,Smartphone,35.0,8.0,,22.0,
+Accounts Receivable,Bookkeeping,35.0,22.0,,7.0,
+Balance Sheet,Intuit QuickBooks,35.0,18.0,,14.0,
+Cold Calling,Outbound Call,35.0,21.0,,7.0,
+Adobe Illustrator,Web Design,35.0,14.0,,9.0,
+Social Media Video,Video Production,35.0,7.0,,18.0,
+Accounting Basics,Bank Reconciliation,35.0,16.0,,16.0,
+Cold Calling,Relationship Management,35.0,13.0,,11.0,
+Internet Marketing,Twitter/X Marketing,35.0,19.0,,9.0,
+Social Media Management,Twitter/X Marketing,35.0,17.0,,11.0,
+Content Creation,Social Media Management,35.0,14.0,,16.0,
+3D Animation,3D Modeling,35.0,11.0,,10.0,
+B2B Marketing,Marketing Strategy,35.0,14.0,,8.0,
+Corporate Brand Identity,Logo Design,35.0,5.0,,25.0,
+US English Dialect,Voice-Over,35.0,11.0,,14.0,
+Video Editing & Production,Video Post-Editing,35.0,8.0,,20.0,
+Social Media Content Creation,Social Media Strategy Skills,35.0,13.0,,10.0,
+Search Engine Optimization,Shopify,35.0,14.0,,15.0,
+Web Development,Website,34.0,10.0,,20.0,
+Facebook,Pay Per Click Advertising,34.0,18.0,,12.0,
+Content Writing,Video Editing,34.0,16.0,,15.0,
+Copywriting,Search Engine Optimization,34.0,17.0,,7.0,
+Android,Android App Development,34.0,8.0,,22.0,
+Reputation Management,Search Engine Optimization,34.0,5.0,,20.0,
+Automation,Python,34.0,10.0,,15.0,
+AI-Generated Video,Adobe Premiere Pro,34.0,10.0,,20.0,
+Custom Web Design,Web Design,34.0,13.0,,13.0,
+Software QA,Software Testing,34.0,9.0,,19.0,
+Video Editing,YouTube Marketing,34.0,12.0,,19.0,
+CSS,Shopify,34.0,10.0,,17.0,
+Manual Testing,Web Testing,34.0,8.0,,20.0,
+Software QA,Web Testing,34.0,10.0,,19.0,
+Canva,Social Media Content Creation,34.0,20.0,,11.0,
+Appointment Scheduling,Appointment Setting,34.0,19.0,,9.0,
+Customer Service,Microsoft Excel,34.0,20.0,,10.0,
+PostgreSQL,TypeScript,34.0,15.0,,12.0,
+Accounting,Microsoft Excel,34.0,20.0,,9.0,
+Education,Video Production,34.0,13.0,,17.0,
+Web Design,WooCommerce,34.0,7.0,,17.0,
+Internet Marketing,SEO Keyword Research,34.0,12.0,,11.0,
+Social Media Management,Social Media Marketing Strategy,33.0,11.0,,14.0,
+Price & Quote Negotiation,Sourcing,33.0,12.0,,11.0,
+Amazon Web Services,Python,33.0,21.0,,7.0,
+Web Design,Website Builder,33.0,10.0,,15.0,
+Lead Generation,Microsoft Excel,33.0,14.0,,9.0,
+Accounting Basics,Intuit QuickBooks,33.0,15.0,,13.0,
+Adobe Premiere Pro,Graphic Design,33.0,14.0,,17.0,
+SEO Backlinking,SEO Performance,33.0,15.0,,10.0,
+Google Analytics,SEO Backlinking,33.0,12.0,,13.0,
+Community Management,Social Media Management,33.0,20.0,,7.0,
+3D Modeling,Architectural Design,33.0,6.0,,19.0,
+Adobe Photoshop,Banner Ad Design,33.0,8.0,,19.0,
+Contract Law,Legal Writing,33.0,9.0,,19.0,
+Mechanical Engineering,SolidWorks,33.0,9.0,,17.0,
+Creative Writing,Social Media Marketing,33.0,12.0,,11.0,
+Mobile App Testing,Web Testing,33.0,14.0,,18.0,
+Responsive Design,Web Development,33.0,9.0,,16.0,
+User Experience Design,Web Design,33.0,18.0,,9.0,
+Camera,Videography,33.0,16.0,,12.0,
+Pay Per Click Advertising,Search Engine Marketing,33.0,16.0,,10.0,
+Corporate Brand Identity,Graphic Design,33.0,4.0,,24.0,
+Adobe Illustrator,Photo Editing,33.0,12.0,,12.0,
+Functional Testing,Software Testing,33.0,11.0,,19.0,
+Copy Editing,English,33.0,5.0,,22.0,
+Social Media Management,Social Media Strategy,33.0,12.0,,13.0,
+Brand Guidelines,Logo Design,33.0,5.0,,20.0,
+Social Media Content Creation,UGC,32.0,5.0,,18.0,
+Social Media Content Creation,TikTok Marketing,32.0,7.0,,24.0,
+Brand Identity Design,Logo Design,32.0,10.0,,19.0,
+Brand Identity Design,Graphic Design,32.0,12.0,,18.0,
+Video Editing,Video Intro & Outro,32.0,15.0,,14.0,
+Mechanical Design,Mechanical Engineering,32.0,9.0,,17.0,
+Shopify Templates,Shopify Theme,32.0,5.0,,21.0,
+TikTok Video,Video Editing,32.0,10.0,,19.0,
+AI-Generated Video,ai video ads,32.0,9.0,,15.0,
+SEO Keyword Research,SEO Writing,32.0,8.0,,16.0,
+Data Entry,Google Sheets,32.0,13.0,,11.0,
+Bookkeeping,QuickBooks Online,32.0,13.0,,12.0,
+Social Media Marketing,Virtual Assistance,32.0,21.0,,10.0,
+Adobe Premiere Pro,Documentary,32.0,7.0,,22.0,
+Email Communication,Phone Support,32.0,22.0,,4.0,
+Lead Generation,Price & Quote Negotiation,32.0,10.0,,6.0,
+Customer Support,Phone Communication,32.0,20.0,,7.0,
+WordPress,WordPress Development,32.0,11.0,,19.0,
+Press Release,Public Relations,32.0,13.0,,9.0,
+Full-Stack Development,Node.js,32.0,20.0,,11.0,
+Customer Support,Data Entry,32.0,20.0,,8.0,
+Node.js,PostgreSQL,32.0,17.0,,12.0,
+Administrative Support,File Management,32.0,24.0,,6.0,
+PostgreSQL,React,32.0,15.0,,8.0,
+Video Editing,Video Editing Deliverables,32.0,9.0,,19.0,
+CRM Automation,Marketing Automation,32.0,12.0,,15.0,
+Bug Reports,Software QA,32.0,8.0,,21.0,
+Mockup,Web Design,32.0,14.0,,13.0,
+Communications,Social Media Marketing,32.0,20.0,,7.0,
+SEO Audit,SEO Performance,32.0,17.0,,10.0,
+Social Media Content Creation,Social Media Strategies,32.0,10.0,,11.0,
+Contract Law,Legal,32.0,11.0,,14.0,
+Data Entry,Data Mining,32.0,11.0,,14.0,
+Documentary,Video Post-Editing,32.0,6.0,,23.0,
+Graphic Design,Shopify,32.0,12.0,,10.0,
+Illustration,Print Design,32.0,11.0,,13.0,
+List Building,Scheduling,31.0,14.0,,8.0,
+Adobe After Effects,Adobe Illustrator,31.0,10.0,,15.0,
+Social Media Strategies,Social Media Strategy Skills,31.0,9.0,,10.0,
+Adobe Photoshop,Photo Manipulation,31.0,7.0,,14.0,
+Data Scraping,Prospect List,31.0,9.0,,12.0,
+Full-Stack Development,JavaScript,31.0,15.0,,13.0,
+Sales,Sales Management,31.0,12.0,,5.0,
+3D Design,Autodesk AutoCAD,31.0,9.0,,16.0,
+3D Design,Architectural Design,31.0,7.0,,16.0,
+Social Media Content,Social Media Engagement,31.0,17.0,,5.0,
+Autodesk AutoCAD,Autodesk Revit,31.0,10.0,,16.0,
+Campaign Management,Lead Generation,31.0,12.0,,9.0,
+Cold Call,Sales,31.0,12.0,,10.0,
+Media Relations,Press Release,31.0,14.0,,8.0,
+Email Communication,Social Media Marketing,31.0,18.0,,8.0,
+iOS,iOS Development,31.0,8.0,,15.0,
+Facebook Ad Campaign,Facebook Ads Manager,31.0,15.0,,10.0,
+Communication Etiquette,Customer Support,31.0,25.0,,2.0,
+Article Writing,Blog Writing,31.0,10.0,,15.0,
+AI Video Generation,Video Editing,31.0,8.0,,17.0,
+Corporate Law,Legal,31.0,9.0,,11.0,
+Male,Middle-Aged Adult,31.0,6.0,,16.0,
+Content Creation,Video Editing,31.0,5.0,,25.0,
+Logo Design,Web Design,31.0,13.0,,13.0,
+3D Modeling,Autodesk 3ds Max,31.0,11.0,,11.0,
+Bug Reports,Manual Testing,31.0,6.0,,23.0,
+Instagram Reels,TikTok Video,31.0,8.0,,20.0,
+Marketing Automation,Marketing Strategy,31.0,11.0,,10.0,
+Video Editing & Production,Video Editing Deliverables,31.0,8.0,,19.0,
+Lead Generation,Search Engine Optimization,31.0,10.0,,13.0,
+On-Camera Presentation,UGC,31.0,,,28.0,
+Circuit Design,PCB Design,31.0,6.0,,19.0,
+Facebook,Video Editing,31.0,17.0,,12.0,
+Google Analytics,SEO Audit,31.0,14.0,,14.0,
+Accounting,Corporate Tax,31.0,15.0,,5.0,
+Graphic Design,Video Post-Editing,31.0,9.0,,18.0,
+Brand Guidelines,Graphic Design,30.0,6.0,,18.0,
+Video Commercial,Videography,30.0,6.0,,16.0,
+AI-Generated Video,Motion Graphics,30.0,6.0,,15.0,
+Accounting Basics,Accounting Software,30.0,13.0,,15.0,
+Social Media Management,Virtual Assistance,30.0,17.0,,11.0,
+Content Strategy,Marketing Strategy,30.0,13.0,,10.0,
+Financial Accounting,Tax Preparation,30.0,18.0,,6.0,
+Social Media Management,Social Media Strategies,30.0,9.0,,12.0,
+Google Analytics,On-Page SEO,30.0,13.0,,12.0,
+API Integration,TypeScript,30.0,13.0,,12.0,
+Explainer Video,Video Commercial,30.0,5.0,,16.0,
+MySQL,Web Development,30.0,4.0,,17.0,
+Internet Marketing,Sales,30.0,14.0,,6.0,
+User Interface Design,Web Design,30.0,20.0,,7.0,
+Adobe After Effects,Videography,30.0,8.0,,18.0,
+AI Video Generation & Editing Deliverables,AI Video Generation & Editing Tools,30.0,9.0,,15.0,
+Motion Graphics,Video Commercial,30.0,7.0,,16.0,
+AI Video Generation,AI-Generated Video,30.0,4.0,,21.0,
+Google Analytics,Marketing Strategy,30.0,11.0,,14.0,
+AI Video Generation & Editing Deliverables,AI Video Generation & Editing Services,30.0,8.0,,16.0,
+Accounts Payable,Bank Reconciliation,30.0,19.0,,6.0,
+Executive Support,Scheduling,30.0,24.0,,3.0,
+Content Creation,On-Camera Presentation,30.0,1.0,,25.0,
+Copywriting,Graphic Design,30.0,10.0,,15.0,
+Data Entry,Google Docs,30.0,15.0,,12.0,
+Accounting Software,Bank Reconciliation,30.0,17.0,,12.0,
+Video Ad,Video Editing,30.0,12.0,,13.0,
+Market Analysis,Market Research,30.0,7.0,,8.0,
+Campaign Management,Facebook Advertising,30.0,11.0,,8.0,
+PPC Campaign Setup & Management,Search Engine Marketing,30.0,14.0,,8.0,
+Cartoon Art,Character Design,30.0,10.0,,17.0,
+Campaign Management,Instagram,30.0,13.0,,9.0,
+Product Design,SolidWorks,30.0,12.0,,14.0,
+Social Media Marketing,Social Media Strategy,30.0,11.0,,13.0,
+2D Animation,Explainer Video,30.0,8.0,,18.0,
+API Integration,n8n,30.0,13.0,,14.0,
+CRM Automation,HighLevel,30.0,8.0,,19.0,
+DaVinci Resolve,Video Post-Editing,30.0,11.0,,15.0,

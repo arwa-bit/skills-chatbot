@@ -1,0 +1,20 @@
+// Export 2: one row per pair seen in at least 30 postings.
+DEFINE
+    MEASURE '_Mesures'[x n budgets] =
+        CALCULATE ( COUNT ( FactOffres[budget_valide] ),
+            CROSSFILTER ( PontOffrePaire[job_id], FactOffres[job_id], BOTH ) )
+    MEASURE '_Mesures'[x median budget] =
+        IF ( [x n budgets] >= 30,
+            CALCULATE ( [Budget médian],
+                CROSSFILTER ( PontOffrePaire[job_id], FactOffres[job_id], BOTH ) ) )
+EVALUATE
+SUMMARIZECOLUMNS (
+    DimPaire[competence_a],
+    DimPaire[competence_b],
+    "postings", [Offres par paire],
+    "n_rates", [Nb taux paire],
+    "median_rate", [Taux médian paire],
+    "n_budgets", [x n budgets],
+    "median_budget", [x median budget]
+)
+ORDER BY [postings] DESC

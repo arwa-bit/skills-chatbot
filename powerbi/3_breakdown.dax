@@ -1,0 +1,13 @@
+// Export 3: number of postings per category, experience level and skill.
+DEFINE
+    MEASURE '_Mesures'[x postings] =
+        CALCULATE ( [Nb offres],
+            CROSSFILTER ( PontOffreCompetence[job_id], FactOffres[job_id], BOTH ) )
+EVALUATE
+SUMMARIZECOLUMNS (
+    DimCategorie[category_group],
+    DimProfil[experience_level],
+    DimCompetence[competence],
+    "postings", [x postings]
+)
+ORDER BY [postings] DESC

@@ -1,0 +1,277 @@
+month,category_group,postings,share_pct
+2025-01,Accounting & Consulting,8315,4.6378
+2025-01,Admin Support,15179,8.4663
+2025-01,Customer Service,3256,1.8161
+2025-01,Data Science & Analytics,6619,3.6918
+2025-01,Design & Creative,43284,24.1422
+2025-01,Engineering & Architecture,6503,3.6271
+2025-01,IT & Networking,4163,2.322
+2025-01,Legal,2217,1.2366
+2025-01,Sales & Marketing,32026,17.8629
+2025-01,Translation,3048,1.7001
+2025-01,"Web, Mobile & Software Dev",46652,26.0207
+2025-01,Writing,8026,4.4766
+2025-02,Accounting & Consulting,7680,4.4965
+2025-02,Admin Support,14533,8.5087
+2025-02,Customer Service,2999,1.7558
+2025-02,Data Science & Analytics,6277,3.675
+2025-02,Design & Creative,41368,24.22
+2025-02,Engineering & Architecture,6604,3.8665
+2025-02,IT & Networking,4099,2.3999
+2025-02,Legal,2133,1.2488
+2025-02,Sales & Marketing,30415,17.8073
+2025-02,Translation,2706,1.5843
+2025-02,"Web, Mobile & Software Dev",44593,26.1082
+2025-02,Writing,7394,4.329
+2025-03,Accounting & Consulting,8208,4.4896
+2025-03,Admin Support,15454,8.453
+2025-03,Customer Service,3164,1.7306
+2025-03,Data Science & Analytics,6630,3.6265
+2025-03,Design & Creative,44791,24.4998
+2025-03,Engineering & Architecture,7182,3.9284
+2025-03,IT & Networking,4239,2.3186
+2025-03,Legal,2211,1.2094
+2025-03,Sales & Marketing,32451,17.7501
+2025-03,Translation,2952,1.6147
+2025-03,"Web, Mobile & Software Dev",47847,26.1714
+2025-03,Writing,7693,4.2079
+2025-04,Accounting & Consulting,7408,4.4544
+2025-04,Admin Support,14850,8.9292
+2025-04,Customer Service,2702,1.6247
+2025-04,Data Science & Analytics,5895,3.5446
+2025-04,Design & Creative,40274,24.2164
+2025-04,Engineering & Architecture,6990,4.203
+2025-04,IT & Networking,3852,2.3162
+2025-04,Legal,2066,1.2423
+2025-04,Sales & Marketing,29377,17.6641
+2025-04,Translation,2712,1.6307
+2025-04,"Web, Mobile & Software Dev",43479,26.1435
+2025-04,Writing,6704,4.0311
+2025-05,Accounting & Consulting,6524,4.1374
+2025-05,Admin Support,14118,8.9533
+2025-05,Customer Service,2630,1.6679
+2025-05,Data Science & Analytics,5559,3.5254
+2025-05,Design & Creative,38880,24.6568
+2025-05,Engineering & Architecture,6621,4.1989
+2025-05,IT & Networking,3514,2.2285
+2025-05,Legal,1934,1.2265
+2025-05,Sales & Marketing,28352,17.9802
+2025-05,Translation,2372,1.5043
+2025-05,"Web, Mobile & Software Dev",40863,25.9143
+2025-05,Writing,6318,4.0067
+2025-06,Accounting & Consulting,6970,4.1683
+2025-06,Admin Support,15286,9.1415
+2025-06,Customer Service,2748,1.6434
+2025-06,Data Science & Analytics,5600,3.349
+2025-06,Design & Creative,42310,25.3028
+2025-06,Engineering & Architecture,7043,4.2119
+2025-06,IT & Networking,3613,2.1607
+2025-06,Legal,1956,1.1698
+2025-06,Sales & Marketing,29873,17.865
+2025-06,Translation,2575,1.5399
+2025-06,"Web, Mobile & Software Dev",42733,25.5557
+2025-06,Writing,6508,3.892
+2025-07,Accounting & Consulting,7510,4.2018
+2025-07,Admin Support,16099,9.0073
+2025-07,Customer Service,2929,1.6388
+2025-07,Data Science & Analytics,5816,3.254
+2025-07,Design & Creative,44269,24.7682
+2025-07,Engineering & Architecture,7254,4.0586
+2025-07,IT & Networking,3851,2.1546
+2025-07,Legal,2214,1.2387
+2025-07,Sales & Marketing,32888,18.4006
+2025-07,Translation,2888,1.6158
+2025-07,"Web, Mobile & Software Dev",46106,25.796
+2025-07,Writing,6909,3.8655
+2025-08,Accounting & Consulting,7384,4.2267
+2025-08,Admin Support,15933,9.1203
+2025-08,Customer Service,2948,1.6875
+2025-08,Data Science & Analytics,5692,3.2582
+2025-08,Design & Creative,44433,25.4342
+2025-08,Engineering & Architecture,6834,3.9119
+2025-08,IT & Networking,3693,2.1139
+2025-08,Legal,2043,1.1694
+2025-08,Sales & Marketing,32377,18.5331
+2025-08,Translation,2796,1.6005
+2025-08,"Web, Mobile & Software Dev",44080,25.2321
+2025-08,Writing,6485,3.7121
+2025-09,Accounting & Consulting,6772,4.2919
+2025-09,Admin Support,13728,8.7004
+2025-09,Customer Service,2975,1.8855
+2025-09,Data Science & Analytics,4992,3.1638
+2025-09,Design & Creative,41212,26.1191
+2025-09,Engineering & Architecture,6056,3.8381
+2025-09,IT & Networking,3510,2.2245
+2025-09,Legal,1908,1.2092
+2025-09,Sales & Marketing,29660,18.7977
+2025-09,Translation,2676,1.696
+2025-09,"Web, Mobile & Software Dev",38649,24.4947
+2025-09,Writing,5647,3.5789
+2025-10,Accounting & Consulting,6458,4.1658
+2025-10,Admin Support,12961,8.3607
+2025-10,Customer Service,2948,1.9017
+2025-10,Data Science & Analytics,5028,3.2434
+2025-10,Design & Creative,41275,26.6251
+2025-10,Engineering & Architecture,5738,3.7014
+2025-10,IT & Networking,3912,2.5235
+2025-10,Legal,2010,1.2966
+2025-10,Sales & Marketing,29803,19.2249
+2025-10,Translation,2881,1.8584
+2025-10,"Web, Mobile & Software Dev",36455,23.5159
+2025-10,Writing,5554,3.5827
+2025-11,Accounting & Consulting,6027,4.1549
+2025-11,Admin Support,12130,8.3622
+2025-11,Customer Service,2875,1.982
+2025-11,Data Science & Analytics,4596,3.1684
+2025-11,Design & Creative,38863,26.7915
+2025-11,Engineering & Architecture,5346,3.6854
+2025-11,IT & Networking,3294,2.2708
+2025-11,Legal,1872,1.2905
+2025-11,Sales & Marketing,27339,18.8471
+2025-11,Translation,3021,2.0826
+2025-11,"Web, Mobile & Software Dev",34682,23.9092
+2025-11,Writing,5012,3.4552
+2025-12,Accounting & Consulting,6457,4.5765
+2025-12,Admin Support,12682,8.9885
+2025-12,Customer Service,2797,1.9824
+2025-12,Data Science & Analytics,4269,3.0257
+2025-12,Design & Creative,36984,26.2129
+2025-12,Engineering & Architecture,5679,4.0251
+2025-12,IT & Networking,2925,2.0731
+2025-12,Legal,1907,1.3516
+2025-12,Sales & Marketing,26478,18.7666
+2025-12,Translation,2396,1.6982
+2025-12,"Web, Mobile & Software Dev",33371,23.6521
+2025-12,Writing,5146,3.6473
+2026-01,Accounting & Consulting,7205,4.6873
+2026-01,Admin Support,13473,8.765
+2026-01,Customer Service,2825,1.8378
+2026-01,Data Science & Analytics,4343,2.8254
+2026-01,Design & Creative,40413,26.2912
+2026-01,Engineering & Architecture,6133,3.9899
+2026-01,IT & Networking,3329,2.1657
+2026-01,Legal,2082,1.3545
+2026-01,Sales & Marketing,30822,20.0517
+2026-01,Translation,2384,1.5509
+2026-01,"Web, Mobile & Software Dev",35378,23.0156
+2026-01,Writing,5326,3.4649
+2026-02,Accounting & Consulting,6863,4.8391
+2026-02,Admin Support,12406,8.7474
+2026-02,Customer Service,2633,1.8565
+2026-02,Data Science & Analytics,4044,2.8514
+2026-02,Design & Creative,37453,26.4079
+2026-02,Engineering & Architecture,6043,4.2609
+2026-02,IT & Networking,2987,2.1061
+2026-02,Legal,1881,1.3263
+2026-02,Sales & Marketing,28067,19.7899
+2026-02,Translation,2224,1.5681
+2026-02,"Web, Mobile & Software Dev",32463,22.8895
+2026-02,Writing,4761,3.357
+2026-03,Accounting & Consulting,7263,4.8893
+2026-03,Admin Support,12556,8.4524
+2026-03,Customer Service,2865,1.9286
+2026-03,Data Science & Analytics,4037,2.7176
+2026-03,Design & Creative,40764,27.4413
+2026-03,Engineering & Architecture,6724,4.5264
+2026-03,IT & Networking,3006,2.0236
+2026-03,Legal,2056,1.384
+2026-03,Sales & Marketing,29798,20.0592
+2026-03,Translation,2059,1.3861
+2026-03,"Web, Mobile & Software Dev",32529,21.8977
+2026-03,Writing,4893,3.2938
+2026-04,Accounting & Consulting,6428,4.6027
+2026-04,Admin Support,11129,7.9688
+2026-04,Customer Service,2727,1.9526
+2026-04,Data Science & Analytics,3807,2.726
+2026-04,Design & Creative,38765,27.7573
+2026-04,Engineering & Architecture,6509,4.6607
+2026-04,IT & Networking,2745,1.9655
+2026-04,Legal,1994,1.4278
+2026-04,Sales & Marketing,29016,20.7766
+2026-04,Translation,2095,1.5001
+2026-04,"Web, Mobile & Software Dev",29974,21.4626
+2026-04,Writing,4468,3.1993
+2026-05,Accounting & Consulting,5523,4.3415
+2026-05,Admin Support,10828,8.5116
+2026-05,Customer Service,2643,2.0776
+2026-05,Data Science & Analytics,3332,2.6192
+2026-05,Design & Creative,35119,27.606
+2026-05,Engineering & Architecture,6189,4.865
+2026-05,IT & Networking,2493,1.9597
+2026-05,Legal,1955,1.5368
+2026-05,Sales & Marketing,26326,20.6941
+2026-05,Translation,1896,1.4904
+2026-05,"Web, Mobile & Software Dev",26530,20.8545
+2026-05,Writing,4381,3.4438
+2026-06,Accounting & Consulting,5119,4.3832
+2026-06,Admin Support,10370,8.8795
+2026-06,Customer Service,2363,2.0234
+2026-06,Data Science & Analytics,2946,2.5226
+2026-06,Design & Creative,32643,27.9511
+2026-06,Engineering & Architecture,5553,4.7549
+2026-06,IT & Networking,2183,1.8692
+2026-06,Legal,1914,1.6389
+2026-06,Sales & Marketing,24797,21.2329
+2026-06,Translation,1939,1.6603
+2026-06,"Web, Mobile & Software Dev",23261,19.9176
+2026-06,Writing,3698,3.1665
+2026-07,Accounting & Consulting,5275,4.6282
+2026-07,Admin Support,9665,8.48
+2026-07,Customer Service,2362,2.0724
+2026-07,Data Science & Analytics,2774,2.4339
+2026-07,Design & Creative,31999,28.0757
+2026-07,Engineering & Architecture,5493,4.8195
+2026-07,IT & Networking,2141,1.8785
+2026-07,Legal,1970,1.7285
+2026-07,Sales & Marketing,24683,21.6567
+2026-07,Translation,1988,1.7443
+2026-07,"Web, Mobile & Software Dev",21824,19.1482
+2026-07,Writing,3800,3.3341
+2026-08,Accounting & Consulting,5114,4.7154
+2026-08,Admin Support,9503,8.7622
+2026-08,Customer Service,2149,1.9815
+2026-08,Data Science & Analytics,2564,2.3641
+2026-08,Design & Creative,30558,28.176
+2026-08,Engineering & Architecture,5591,5.1552
+2026-08,IT & Networking,1888,1.7408
+2026-08,Legal,1842,1.6984
+2026-08,Sales & Marketing,23923,22.0582
+2026-08,Translation,2052,1.892
+2026-08,"Web, Mobile & Software Dev",19674,18.1404
+2026-08,Writing,3596,3.3157
+2026-09,Accounting & Consulting,4881,4.8667
+2026-09,Admin Support,8889,8.863
+2026-09,Customer Service,2116,2.1098
+2026-09,Data Science & Analytics,2692,2.6841
+2026-09,Design & Creative,28229,28.1465
+2026-09,Engineering & Architecture,4994,4.9794
+2026-09,IT & Networking,1832,1.8266
+2026-09,Legal,1832,1.8266
+2026-09,Sales & Marketing,22066,22.0015
+2026-09,Translation,1829,1.8237
+2026-09,"Web, Mobile & Software Dev",17433,17.3821
+2026-09,Writing,3500,3.4898
+2026-10,Accounting & Consulting,4597,4.8677
+2026-10,Admin Support,8205,8.6882
+2026-10,Customer Service,2101,2.2247
+2026-10,Data Science & Analytics,2294,2.4291
+2026-10,Design & Creative,26035,27.5684
+2026-10,Engineering & Architecture,5024,5.3199
+2026-10,IT & Networking,1907,2.0193
+2026-10,Legal,1890,2.0013
+2026-10,Sales & Marketing,21547,22.816
+2026-10,Translation,1932,2.0458
+2026-10,"Web, Mobile & Software Dev",15429,16.3377
+2026-10,Writing,3477,3.6818
+2026-11,Accounting & Consulting,4117,5.0977
+2026-11,Admin Support,7077,8.7628
+2026-11,Customer Service,1883,2.3315
+2026-11,Data Science & Analytics,1938,2.3996
+2026-11,Design & Creative,22114,27.3817
+2026-11,Engineering & Architecture,4008,4.9627
+2026-11,IT & Networking,1572,1.9465
+2026-11,Legal,1768,2.1891
+2026-11,Sales & Marketing,18572,22.996
+2026-11,Translation,1930,2.3897
+2026-11,"Web, Mobile & Software Dev",12699,15.724
+2026-11,Writing,3084,3.8186
